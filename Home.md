@@ -12,7 +12,7 @@ package com.example.gojunho.changeimageapplication;import android.support.v7.app
 메인XML에 대한 소스코드)
 
 < ?xml version="2.0" encoding="utf-8"?>
-<LinearLayout
+< LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
