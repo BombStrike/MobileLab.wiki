@@ -45,7 +45,57 @@ Welcome to the MobileLab wiki!
 
 
 자바 MainActivity 클래스 소스코드 작성)
-package com.example.gojunho.changeimageapplication;import android.support.v7.app.AppCompatActivity;import android.os.Bundle;import android.view.View;import android.widget.Button;import android.widget.ImageView;public class MainActivity extends AppCompatActivity { // "Main activity" class refers to "AppCompatActivity" classint imageIndex = 0;ImageView imageview1 = null, imageview2 = null; // initialize instance imageview1, imageview2@Overrideprotected void onCreate(Bundle savedInstanceState) {super.onCreate(savedInstanceState); //startsetContentView(R.layout.activity_main); // set view of contents of "activity_main"Button button = (Button)findViewById(R.id.button); // new object "button" and find by id.imageview1 = (ImageView)findViewById(R.id.imageView1);imageview2 = (ImageView)findViewById(R.id.imageView2);imageview1.setImageResource(R.drawable.androidblue);imageview2.setImageResource(R.drawable.androidred);imageview1.setVisibility(View.VISIBLE);imageview2.setVisibility(View.INVISIBLE);button.setOnClickListener(new View.OnClickListener(){@Overridepublic void onClick(View view) {imageIndex = 1 - imageIndex;if ( imageIndex == 0 ){  //show "blue android"imageview1.setVisibility(View.VISIBLE);imageview2.setVisibility(View.INVISIBLE);}else{ //show "red android"imageview1.setVisibility(View.INVISIBLE);imageview2.setVisibility(View.VISIBLE);}}});}}
+package com.example.gojunho.changeimageapplication;
+
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.ImageView;
+
+public class MainActivity extends AppCompatActivity { // "Main activity" class refers to "AppCompatActivity" class
+
+    int imageIndex = 0;
+    ImageView imageview1 = null, imageview2 = null; // initialize instance imageview1, imageview2
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState); //start
+        setContentView(R.layout.activity_main); // set view of contents of "activity_main"
+
+        Button button = (Button)findViewById(R.id.button); // new object "button" and find by id.
+
+        imageview1 = (ImageView)findViewById(R.id.imageView1);
+        imageview2 = (ImageView)findViewById(R.id.imageView2);
+
+        imageview1.setImageResource(R.drawable.androidblue);
+        imageview2.setImageResource(R.drawable.androidred);
+
+        imageview1.setVisibility(View.VISIBLE);
+        imageview2.setVisibility(View.INVISIBLE);
+
+
+        button.setOnClickListener(new View.OnClickListener(){
+
+            @Override
+            public void onClick(View view) {
+                imageIndex = 1 - imageIndex;
+
+                if ( imageIndex == 0 ){  //show "blue android"
+                    imageview1.setVisibility(View.VISIBLE);
+                    imageview2.setVisibility(View.INVISIBLE);
+                }
+
+                else{ //show "red android"
+                    imageview1.setVisibility(View.INVISIBLE);
+                    imageview2.setVisibility(View.VISIBLE);
+                }
+
+            }
+        });
+    }
+}
+
 
 (LAB1.2)
 메인XML에 대한 소스코드)
