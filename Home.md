@@ -63,3 +63,46 @@ package com.example.gojunho.changeimageapplication;import android.support.v7.app
 
 
 </LinearLayout>
+
+
+**자바 MainActivity 클래스 소스코드 작성)**
+package com.example.gojunho.edittextprintapplication;
+
+import android.support.v7.app.AppCompatActivity;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+
+public class MainActivity extends AppCompatActivity {
+    public EditText edit_name;
+
+    public Button btn_print; // Button type instance "btn_print"
+    public Button btn_clear; // Button type instance "btn_clear"
+    public TextView view_print; // TextView type instance "view_print"
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main); // start viewing for "activity_main" XML
+
+        init();
+    }
+
+    public void init(){ // function to initialize
+
+    }
+
+    public void clearClicked(View v){
+        edit_name.setText("");
+
+    }
+
+    public void printClicked(View v){
+        String text="";
+
+
+    }
+}
